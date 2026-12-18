@@ -1,0 +1,7 @@
+# Personal documents (CV contains phone number and home address)
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

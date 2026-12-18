@@ -1,0 +1,137 @@
+{
+  "site": {
+    "title": "Huthaifah Khurshid Siddiqui | Portfolio",
+    "description": "Computer Science student and software engineer in Karachi, working on web apps, AI/ML and geospatial systems."
+  },
+  "profile": {
+    "name": "Huthaifah Khurshid Siddiqui",
+    "firstName": "Huthaifah",
+    "initials": "HS",
+    "photo": null,
+    "role": "Computer Science Student & Software Engineer",
+    "location": "Karachi, Pakistan",
+    "bio": "I'm a Computer Science student at GU Tech University and a Flutter Web developer intern. I build web platforms, AI/ML models and real-time tracking systems that solve practical, field-level problems. Let's collaborate and bring your ideas to life.",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "icon": "linkedin",
+        "url": "https://linkedin.com/in/huthaifah-khurshid-siddiqui-023a56396"
+      },
+      {
+        "label": "Email",
+        "icon": "mail",
+        "url": "mailto:hkships20070806@gmail.com"
+      }
+    ]
+  },
+
+  "experience": {
+    "heading": "Work Experience",
+    "entries": [
+      {
+        "role": "Flutter Web App Developer Intern",
+        "company": "Global Technology Consulting Access Hub (GTACH)",
+        "url": null,
+        "period": "Aug 24, 2026 - Oct 5, 2026",
+        "meta": "Development Department · Completed & certified (Ref# GTACH/16/HRD/IL/2026-16)",
+        "points": [
+          "Architected and developed responsive, high-performance web applications using Flutter for Web, with scalable state management and intuitive UI/UX design.",
+          "Integrated RESTful web APIs and MySQL backend services following agile software engineering best practices, ensuring seamless cross-browser compatibility.",
+          "Reduced web bundle load times and optimised the client-side rendering pipeline to deliver smooth user experiences."
+        ]
+      }
+    ],
+    "liveWork": {
+      "heading": "Live work",
+      "intro": "Web applications I've built that you can open right now.",
+      "items": [
+        {
+          "title": "Astra Chem ERP",
+          "subtitle": "ERP system for Astra Chem International",
+          "url": "https://astrachem.netlify.app/",
+          "image": "assets/img/astrachem.jpg",
+          "imageAlt": "Login screen of the Astra Chem ERP system",
+          "description": "A branded enterprise resource planning web app for a chemical company, with a secure sign-in gate in front of the internal system.",
+          "tags": ["ERP", "Web App", "Authentication", "Responsive UI"]
+        },
+        {
+          "title": "MangroveOS",
+          "subtitle": "Restoring Pakistan's mangroves",
+          "url": "https://mangroveos.netlify.app/",
+          "image": "assets/img/mangroveos.jpg",
+          "imageAlt": "MangroveOS home page with a 3D mangrove illustration",
+          "description": "A platform that brings satellite maps, field observations and site checks into one place for researchers, conservation teams and coastal communities across the Indus Delta, Karachi and Balochistan. Available in English and Urdu.",
+          "tags": ["Satellite Maps", "GIS", "Conservation", "English / اردو"]
+        }
+      ]
+    }
+  },
+
+  "projects": {
+    "heading": "My Projects",
+    "items": [
+      {
+        "title": "Ibrahim Hyderi Fishermen Digital Ecosystem",
+        "subtitle": "Core Architect & Programming Analyst · Academic / independent project",
+        "image": null,
+        "tags": ["MySQL", "Python", "C++", "Machine Learning", "GPS", "Sensor Fusion"],
+        "description": "A digital platform for the Ibrahim Hyderi fishing community: a registration and management system, real-time GPS tracking for safety alerts and route optimisation, and ML models for fish-catch prediction and trend analysis.",
+        "points": [
+          "Designed relational MySQL structures and interactive dashboards to track socio-economic statistics and profile lifecycles.",
+          "Built location-tracking algorithms that combine real-time GPS and geospatial data with sensor fusion.",
+          "Deployed ML models for catch prediction and engineered secure pipelines for raw marine data.",
+          "Wrote core backend modules in Python and C++, tuning data structures to cut latency."
+        ],
+        "buttons": []
+      },
+      {
+        "title": "Environmental Spatial Analysis & Ecosystem Modeling",
+        "subtitle": "Independent research · Ongoing",
+        "image": null,
+        "tags": ["Google Earth Engine", "Satellite Imagery", "GIS", "Remote Sensing"],
+        "description": "Research into mangrove preservation, coastal conservation and environmental tracking using satellite imagery in Google Earth Engine.",
+        "points": [],
+        "buttons": [
+          { "label": "See MangroveOS", "url": "https://mangroveos.netlify.app/", "style": "primary" }
+        ]
+      }
+    ]
+  },
+
+  "education": {
+    "heading": "Education",
+    "entries": [
+      {
+        "title": "BS in Computer Science (BSCS)",
+        "institution": "GU Tech University",
+        "period": "2025 - Present",
+        "description": "Core coursework: Software Engineering, Object-Oriented Programming (OOP), Data Structures & Algorithms, Database Systems (MySQL), Digital Logic Design, Discrete Structures and Location Analytics."
+      }
+    ]
+  },
+
+  "skills": {
+    "heading": "Skills",
+    "groups": [
+      { "name": "Languages & Mobile/Web", "items": ["C", "C++", "Python", "JavaScript", "CSS", "Flutter (Mobile & Web)"] },
+      { "name": "Databases & Web/Tools", "items": ["MySQL", "Relational Database Design", "REST APIs", "React", "Google Earth Engine"] },
+      { "name": "Software Engineering", "items": ["System Architecture", "State Management", "Code Debugging", "End-to-End Development"] },
+      { "name": "AI & Machine Learning", "items": ["AI Modelling", "Deep Learning", "Agentic AI Systems", "Computer Vision", "NLP"] },
+      { "name": "Tracking & Geospatial", "items": ["Real-time Asset Tracking", "GPS Integration", "Sensor Fusion", "GIS Mapping", "Location Analytics", "Power BI"] }
+    ],
+    "competencies": [
+      "Fast Learner & Adaptable",
+      "Analytical Thinking",
+      "Software Engineering Best Practices",
+      "Flutter Web & Mobile",
+      "Cross-functional Communication",
+      "Technical Documentation",
+      "Team Collaboration"
+    ]
+  },
+
+  "contact": {
+    "heading": "Get in touch",
+    "text": "I'm open to internships, collaborations and research projects. The quickest way to reach me is by email or LinkedIn."
+  }
+}
